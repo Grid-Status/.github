@@ -1,4 +1,4 @@
-![Grid Status Logo](../assets/Grid-Status.gif)
+<img src="../assets/Grid-Status.gif" alt="Grid Status Logo" height="10%">
 
 ## Lights Out! 
 *Welcome to Grid Status.*
